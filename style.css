@@ -1,0 +1,12 @@
+caption::first-letter,
+td::first-letter{
+font-size:24px;
+}
+body {
+ background-color: #CBC3E3;
+ min-height: 5000px;
+ margin:0px;
+}
+html {
+ font-size:300%;
+ }
